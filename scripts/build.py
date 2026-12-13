@@ -70,7 +70,7 @@ write("national-by-hour.csv", list(national[0]), national)
 summary = []
 for y in range(FIRST, LAST + 1):
     ny = y + 1
-    row = dict(new_year=ny, label=f"{y}-{str(ny)[2:]}", national_ban="COVID-19 ban" if ny in COVID_BAN else "none")
+    row = dict(new_year=ny, label=f"{y}\u2013{str(ny)[2:]}", national_ban="COVID-19 ban" if ny in COVID_BAN else "none")
     for pol, pre in (("PM10", "pm10"), ("PM2.5", "pm25")):
         aft = statistics.mean(med[(ny, pol, h)][0] for h in range(-12, -6))
         first, first_n = med[(ny, pol, 0)]

@@ -59,7 +59,7 @@
           {
             "name": "label",
             "type": "string",
-            "description": "The New Year as a span, e.g. 2025-26."
+            "description": "The New Year as a span, e.g. 2025–26 (en dash)."
           },
           {
             "name": "national_ban",
@@ -344,12 +344,12 @@
             "type": "text",
             "staticData": [
               {
-                "label": "2023-24",
+                "label": "2023–24",
                 "v": 235,
                 "t": "Red: first hour of 1 January"
               },
               {
-                "label": "2023-24",
+                "label": "2023–24",
                 "v": 215,
                 "t": "Black: afternoon of 31 December"
               }
