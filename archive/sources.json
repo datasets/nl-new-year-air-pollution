@@ -1,0 +1,156 @@
+{
+  "retrieved": "2026-12-13",
+  "api": "https://api.luchtmeetnet.nl/open_api",
+  "files": [
+    {
+      "name": "luchtmeetnet-open-data-page.json",
+      "bytes": 13043,
+      "sha256": "b81c0af9e9e22b2d2fab8e5d78d9caedd786e149278e3dbb8e5b9ed07dc5fc97"
+    },
+    {
+      "name": "raw/2012-2013-PM10.json",
+      "bytes": 36674,
+      "sha256": "4666eb42c9b9244b8ccf93d39e12c144cb2473d3876a196d86f0c05a72fbe692"
+    },
+    {
+      "name": "raw/2012-2013-PM25.json",
+      "bytes": 28431,
+      "sha256": "3ea63e9d06da01c43ff1ca652044024935180df69f5e56d6333a05839f0b2424"
+    },
+    {
+      "name": "raw/2013-2014-PM10.json",
+      "bytes": 116889,
+      "sha256": "56531ba046fd6e0aa7d578ce8e0039ac2a41607afae37b3224946bf563bee7c3"
+    },
+    {
+      "name": "raw/2013-2014-PM25.json",
+      "bytes": 117365,
+      "sha256": "2f2034868d6365428bf1b0d671d59f00af1c18a8d00019bdd6f173c6c01da65b"
+    },
+    {
+      "name": "raw/2014-2015-PM10.json",
+      "bytes": 537198,
+      "sha256": "cac8d0d8ffcb263f4c36ae534fc5557dc707338f38d35fe78ab57d3698b2b32e"
+    },
+    {
+      "name": "raw/2014-2015-PM25.json",
+      "bytes": 353537,
+      "sha256": "12e79f6fe19beaf293e606b4c4d0bebecea7e10ce76f53c77c36ce7f075d8915"
+    },
+    {
+      "name": "raw/2015-2016-PM10.json",
+      "bytes": 559816,
+      "sha256": "f3464a71a647162b79fb32ade2d4e4f327251fb8a9270f39b539446855ab5090"
+    },
+    {
+      "name": "raw/2015-2016-PM25.json",
+      "bytes": 378045,
+      "sha256": "0d83094df988f201cedb182bcb9f0e66f39e8464fabfa096e22ce8cd8ffae28d"
+    },
+    {
+      "name": "raw/2016-2017-PM10.json",
+      "bytes": 595111,
+      "sha256": "fcbb502b3bc4fe5e1acf2bd0afef0363534004a4d2a9697de70b30a10b2d4c4a"
+    },
+    {
+      "name": "raw/2016-2017-PM25.json",
+      "bytes": 412387,
+      "sha256": "a32ad727a2d950daa34fc20b7d36a28d5c50baf22a3110b94c6e0f6353237a08"
+    },
+    {
+      "name": "raw/2017-2018-PM10.json",
+      "bytes": 591953,
+      "sha256": "542c56fe0284db812308cae959884d692148d42895f8f06e37c56ff0823a7a06"
+    },
+    {
+      "name": "raw/2017-2018-PM25.json",
+      "bytes": 409500,
+      "sha256": "5ed47e9062ce1d5b02eb86a53ebca426f3650fe848202a556f8203cca70262f0"
+    },
+    {
+      "name": "raw/2018-2019-PM10.json",
+      "bytes": 608527,
+      "sha256": "eb6010297f1ae8d6b3056d40d38b1e6dccdeb8bf06013032f01cb56d03f22cf2"
+    },
+    {
+      "name": "raw/2018-2019-PM25.json",
+      "bytes": 406936,
+      "sha256": "68293313b04122d9bca284409a35f93d16250b2483b96f0024b923fdbc664f1e"
+    },
+    {
+      "name": "raw/2019-2020-PM10.json",
+      "bytes": 647214,
+      "sha256": "e9b5f15448b65d83be391079b5aee7c3a6ad88263b1f815ecec54abffecc0fa1"
+    },
+    {
+      "name": "raw/2019-2020-PM25.json",
+      "bytes": 440763,
+      "sha256": "2336b7e15835cb264c47e9bb4b02e52052565276e23f94b495d51be331e5d40c"
+    },
+    {
+      "name": "raw/2020-2021-PM10.json",
+      "bytes": 804158,
+      "sha256": "8a9f04986512301aaa5ef478c800f09fca59bb178c78b2197af9d568ad2fa148"
+    },
+    {
+      "name": "raw/2020-2021-PM25.json",
+      "bytes": 551950,
+      "sha256": "7cc25a228dd6c14925f2a9c1ad76a0b01f302e088f12db1ce1f99fedd4220171"
+    },
+    {
+      "name": "raw/2021-2022-PM10.json",
+      "bytes": 821904,
+      "sha256": "e8602d9143d047e9984df596a3a3e596d7488959ce5ecdfcdb980662ac96c75f"
+    },
+    {
+      "name": "raw/2021-2022-PM25.json",
+      "bytes": 580431,
+      "sha256": "5531592dae6733a32f57fafadcfd7650ae79712cfa32dd7ec062ba3b772fdd6d"
+    },
+    {
+      "name": "raw/2022-2023-PM10.json",
+      "bytes": 841616,
+      "sha256": "636fa363fac72bbb3fa1c21816fc7cea549439c48a2bf6c66d4719e0a07809d5"
+    },
+    {
+      "name": "raw/2022-2023-PM25.json",
+      "bytes": 607832,
+      "sha256": "86627b0bfedef4a40a78920960b056b5b467da8d28b400c323091fc6a1308f93"
+    },
+    {
+      "name": "raw/2023-2024-PM10.json",
+      "bytes": 842358,
+      "sha256": "40da400f09c25498d076892f51df73e6ecd2077b097ff6a1968c09b50a81c365"
+    },
+    {
+      "name": "raw/2023-2024-PM25.json",
+      "bytes": 648407,
+      "sha256": "b418ee1ad42bf84444ee34717cbe4f955d1c3867fafcf021dbc848f0e38c5561"
+    },
+    {
+      "name": "raw/2024-2025-PM10.json",
+      "bytes": 879248,
+      "sha256": "771d6cde03c9cea5cf62b510370847bb4baf7a720fff135041326571884caf37"
+    },
+    {
+      "name": "raw/2024-2025-PM25.json",
+      "bytes": 690758,
+      "sha256": "1b608374f578dd3fc18869ac41928a8214a23bcffe6cec9239723b80f6650d47"
+    },
+    {
+      "name": "raw/2025-2026-PM10.json",
+      "bytes": 855074,
+      "sha256": "12c82701b788e5f2ea1104e2719b37cdbb453c410e912f0872e0c96c8040c05e"
+    },
+    {
+      "name": "raw/2025-2026-PM25.json",
+      "bytes": 661631,
+      "sha256": "52b4c9a11c68314f222a1dba64ba96aefe3e1f14339ca8d20ea990e9cb233cbb"
+    },
+    {
+      "name": "raw/stations.json",
+      "bytes": 42839,
+      "sha256": "53d8598af57c2dabe1c95fb0eed9fc76d62dc8be492df47c89456793ce645d8c"
+    }
+  ]
+}

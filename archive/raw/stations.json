@@ -1,0 +1,2573 @@
+{
+ "NL01485": {
+  "type": "Municipal",
+  "components": [
+   "C6H6",
+   "C7H8",
+   "NO",
+   "NO2",
+   "O3",
+   "PM10",
+   "SO2",
+   "PM25"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    4.35524,
+    51.86742
+   ]
+  },
+  "municipality": "Rotterdam",
+  "url": "",
+  "province": null,
+  "organisation": "DCMR (Rijnmond)",
+  "location": "Rotterdam-Hoogvliet",
+  "year_start": "",
+  "description": {
+   "NL": "Rotterdam-Hoogvliet",
+   "EN": "Rotterdam-Hoogvliet"
+  }
+ },
+ "NL01487": {
+  "type": "Traffic",
+  "components": [
+   "PM25",
+   "NO",
+   "FN",
+   "PM10",
+   "BCWB",
+   "NO2"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    4.48066,
+    51.89113
+   ]
+  },
+  "municipality": "Rotterdam",
+  "url": "",
+  "province": null,
+  "organisation": "DCMR (Rijnmond)",
+  "location": "Rotterdam-Pleinweg",
+  "year_start": "",
+  "description": {
+   "NL": "Rotterdam-Pleinweg",
+   "EN": "Rotterdam-Pleinweg"
+  }
+ },
+ "NL01488": {
+  "type": "Municipal",
+  "components": [
+   "PM25",
+   "NO",
+   "FN",
+   "PM10",
+   "BCWB",
+   "NO2"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    4.48759,
+    51.89361
+   ]
+  },
+  "municipality": "Rotterdam",
+  "url": "",
+  "province": null,
+  "organisation": "DCMR (Rijnmond)",
+  "location": "Rotterdam-Zwartewaalstraat",
+  "year_start": "",
+  "description": {
+   "NL": "Rotterdam-Zwartewaalstraat",
+   "EN": "Rotterdam-Zwartewaalstraat"
+  }
+ },
+ "NL01489": {
+  "type": "Traffic",
+  "components": [
+   "PM25",
+   "NO",
+   "PM10",
+   "NO2"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    4.58007,
+    51.86942
+   ]
+  },
+  "municipality": "Ridderkerk",
+  "url": "",
+  "province": null,
+  "organisation": "DCMR (Rijnmond)",
+  "location": "Ridderkerk-A16",
+  "year_start": "",
+  "description": {
+   "NL": "Ridderkerk-A16",
+   "EN": "Ridderkerk-A16"
+  }
+ },
+ "NL01491": {
+  "type": "Traffic",
+  "components": [
+   "PM25",
+   "NO",
+   "FN",
+   "PM10",
+   "BCWB",
+   "NO2"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    4.4307,
+    51.93858
+   ]
+  },
+  "municipality": "Rotterdam",
+  "url": "",
+  "province": null,
+  "organisation": "DCMR (Rijnmond)",
+  "location": "Overschie-A13",
+  "year_start": "",
+  "description": {
+   "NL": "Overschie-A13",
+   "EN": "Overschie-A13"
+  }
+ },
+ "NL01493": {
+  "type": "Traffic",
+  "components": [
+   "FN",
+   "NO",
+   "NO2",
+   "O3",
+   "PM10",
+   "PM25",
+   "BCWB"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    4.46136,
+    51.92711
+   ]
+  },
+  "municipality": "Rotterdam",
+  "url": "",
+  "province": null,
+  "organisation": "DCMR (Rijnmond)",
+  "location": "Rotterdam-Statenweg",
+  "year_start": "",
+  "description": {
+   "NL": "Rotterdam-Statenweg",
+   "EN": "Rotterdam-Statenweg"
+  }
+ },
+ "NL01494": {
+  "type": "Municipal",
+  "components": [
+   "C6H6",
+   "C7H8",
+   "FN",
+   "NO",
+   "NO2",
+   "O3",
+   "PM10",
+   "PM25",
+   "PS",
+   "BCWB"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    4.40139,
+    51.92139
+   ]
+  },
+  "municipality": "Schiedam",
+  "url": "",
+  "province": null,
+  "organisation": "DCMR (Rijnmond)",
+  "location": "Schiedam-A.Arienstraat",
+  "year_start": "",
+  "description": {
+   "NL": "Schiedam-A.Arienstraat",
+   "EN": "Schiedam-A.Arienstraat"
+  }
+ },
+ "NL01495": {
+  "type": "Municipal",
+  "components": [
+   "C6H6",
+   "C7H8",
+   "NO",
+   "NO2",
+   "O3",
+   "PM10",
+   "PM25",
+   "SO2"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    4.22799,
+    51.93207
+   ]
+  },
+  "municipality": "Maassluis",
+  "url": "",
+  "province": null,
+  "organisation": "DCMR (Rijnmond)",
+  "location": "Maassluis-Kwartellaan",
+  "year_start": "",
+  "description": {
+   "NL": "Maassluis-Kwartellaan",
+   "EN": "Maassluis-Kwartellaan"
+  }
+ },
+ "NL01496": {
+  "type": "Other",
+  "components": [
+   "C6H6",
+   "C7H8",
+   "FN",
+   "NO",
+   "NO2",
+   "O3",
+   "PM10",
+   "PM25",
+   "SO2",
+   "BCWB"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    4.121944,
+    51.977802999084986
+   ]
+  },
+  "municipality": "Rotterdam",
+  "url": "",
+  "province": null,
+  "organisation": "DCMR (Rijnmond)",
+  "location": "Rotterdam-HvHolland",
+  "year_start": "",
+  "description": {
+   "NL": "Rotterdam Hoek van Holland",
+   "EN": "Rotterdam Hoek van Holland"
+  }
+ },
+ "NL01497": {
+  "type": "Regional",
+  "components": [
+   "PM25",
+   "NO",
+   "LKI",
+   "PM10",
+   "NO2"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    3.99972,
+    51.933517
+   ]
+  },
+  "municipality": "Rotterdam",
+  "url": null,
+  "province": null,
+  "organisation": "DCMR (Rijnmond)",
+  "location": "Rotterdam-Maasvlakte",
+  "year_start": "2020",
+  "description": {
+   "NL": "Rotterdam - Maasvlakte",
+   "EN": "Measuring site Maasvlakte"
+  }
+ },
+ "NL01909": null,
+ "NL01912": {
+  "type": "Regional",
+  "components": [
+   "NO2",
+   "PM10",
+   "PM25"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    4.563812,
+    51.861729
+   ]
+  },
+  "municipality": "Ridderkerk",
+  "url": "",
+  "province": null,
+  "organisation": "DCMR (Rijnmond)",
+  "location": "Ridderkerk-Voorweg",
+  "year_start": "2018",
+  "description": {
+   "NL": "Ridderkerk-Voorweg",
+   "EN": "Ridderkerk-Voorweg"
+  }
+ },
+ "NL01913": {
+  "type": "Industrial",
+  "components": [
+   "NO2",
+   "NO",
+   "PM10",
+   "PM25",
+   "FN",
+   "BCWB",
+   "PS"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    3.83859,
+    51.27938
+   ]
+  },
+  "municipality": "Terneuzen",
+  "url": null,
+  "province": null,
+  "organisation": "DCMR (Rijnmond)",
+  "location": "Sluiskil-Stroodorpestraat",
+  "year_start": "2020",
+  "description": {
+   "NL": "Sluiskil",
+   "EN": "Sluiskil"
+  }
+ },
+ "NL10131": {
+  "type": "Regional",
+  "components": [
+   "FN",
+   "NH3",
+   "NO",
+   "NO2",
+   "O3",
+   "PM10",
+   "PM25",
+   "BCWB"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    5.85307,
+    51.54052
+   ]
+  },
+  "municipality": "Venray",
+  "url": "",
+  "province": null,
+  "organisation": "RIVM",
+  "location": "Vredepeel-Vredeweg",
+  "year_start": "",
+  "description": {
+   "NL": "Vredepeel-Vredeweg",
+   "EN": "Vredepeel-Vredeweg"
+  }
+ },
+ "NL10133": {
+  "type": "Regional",
+  "components": [
+   "SO2",
+   "NO",
+   "PM10",
+   "O3",
+   "NO2"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    5.881748,
+    50.90228
+   ]
+  },
+  "municipality": "Beekdaelen",
+  "url": "",
+  "province": null,
+  "organisation": "RIVM",
+  "location": "Wijnandsrade-Opfergeltstraat",
+  "year_start": "",
+  "description": {
+   "NL": "Wijnandsrade-Opfergeltstraat",
+   "EN": "Wijnandsrade-Opfergeltstraat"
+  }
+ },
+ "NL10136": {
+  "type": "Traffic",
+  "components": [
+   "PM25",
+   "NO",
+   "PM10",
+   "NO2"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    5.970496,
+    50.88796
+   ]
+  },
+  "municipality": "Heerlen",
+  "url": "",
+  "province": null,
+  "organisation": "RIVM",
+  "location": "Heerlen-Looierstraat",
+  "year_start": "",
+  "description": {
+   "NL": "Heerlen-Looierstraat",
+   "EN": "Heerlen-Looierstraat"
+  }
+ },
+ "NL10138": {
+  "type": "Municipal",
+  "components": [
+   "FN",
+   "NO",
+   "NO2",
+   "O3",
+   "PM10",
+   "PM25",
+   "BCWB"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    5.986853,
+    50.90032
+   ]
+  },
+  "municipality": "Heerlen",
+  "url": "",
+  "province": null,
+  "organisation": "RIVM",
+  "location": "Heerlen-Jamboreepad",
+  "year_start": "",
+  "description": {
+   "NL": "Heerlen-Jamboreepad",
+   "EN": "Heerlen-Jamboreepad"
+  }
+ },
+ "NL10230": {
+  "type": "Regional",
+  "components": [
+   "PM25",
+   "NO",
+   "PM10",
+   "O3",
+   "NO2"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    5.14845,
+    51.51844
+   ]
+  },
+  "municipality": "Hilvarenbeek",
+  "url": "",
+  "province": null,
+  "organisation": "RIVM",
+  "location": "Biest Houtakker-Biestsestraat",
+  "year_start": "",
+  "description": {
+   "NL": "Biest Houtakker-Biestsestraat",
+   "EN": "Biest Houtakker-Biestsestraat"
+  }
+ },
+ "NL10235": {
+  "type": "Regional",
+  "components": [
+   "NO",
+   "PM10",
+   "O3",
+   "NO2"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    4.359835,
+    51.43444
+   ]
+  },
+  "municipality": "Woensdrecht",
+  "url": "",
+  "province": null,
+  "organisation": "RIVM",
+  "location": "Huijbergen-Vennekenstraat",
+  "year_start": "",
+  "description": {
+   "NL": "Huijbergen-Vennekenstraat",
+   "EN": "Huijbergen-Vennekenstraat"
+  }
+ },
+ "NL10236": {
+  "type": "Traffic",
+  "components": [
+   "NO",
+   "PM10",
+   "O3",
+   "NO2"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    5.47235,
+    51.46866
+   ]
+  },
+  "municipality": "Eindhoven",
+  "url": "",
+  "province": null,
+  "organisation": "RIVM",
+  "location": "Eindhoven-Genovevalaan",
+  "year_start": "",
+  "description": {
+   "NL": "Eindhoven-Genovevalaan",
+   "EN": "Eindhoven-Genovevalaan"
+  }
+ },
+ "NL10237": {
+  "type": "Traffic",
+  "components": [
+   "NO",
+   "FN",
+   "PM10",
+   "BCWB",
+   "NO2"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    5.444833,
+    51.44416
+   ]
+  },
+  "municipality": "Eindhoven",
+  "url": "",
+  "province": null,
+  "organisation": "RIVM",
+  "location": "Eindhoven-Noordbrabantlaan",
+  "year_start": "",
+  "description": {
+   "NL": "Eindhoven-Noordbrabantlaan",
+   "EN": "Eindhoven-Noordbrabantlaan"
+  }
+ },
+ "NL10240": {
+  "type": "Traffic",
+  "components": [
+   "PM25",
+   "NO",
+   "PM10",
+   "NO2"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    4.824944,
+    51.59353
+   ]
+  },
+  "municipality": "Breda",
+  "url": "",
+  "province": null,
+  "organisation": "RIVM",
+  "location": "Breda-Tilburgseweg",
+  "year_start": "",
+  "description": {
+   "NL": "Breda-Tilburgseweg",
+   "EN": "Breda-Tilburgseweg"
+  }
+ },
+ "NL10241": {
+  "type": "Municipal",
+  "components": [
+   "PM25",
+   "NO",
+   "PM10",
+   "O3",
+   "NO2"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    4.781016,
+    51.60308
+   ]
+  },
+  "municipality": "Breda",
+  "url": "",
+  "province": null,
+  "organisation": "RIVM",
+  "location": "Breda-Bastenakenstraat",
+  "year_start": "",
+  "description": {
+   "NL": "Breda-Bastenakenstraat",
+   "EN": "Breda-Bastenakenstraat"
+  }
+ },
+ "NL10246": {
+  "type": "Regional",
+  "components": [
+   "NO",
+   "NO2",
+   "PM10"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    4.515271,
+    51.653729
+   ]
+  },
+  "municipality": "Moerdijk",
+  "url": "",
+  "province": null,
+  "organisation": "RIVM",
+  "location": "Fijnaart-Zwingelspaansedijk",
+  "year_start": "",
+  "description": {
+   "NL": "Fijnaart-Zwingelspaansedijk",
+   "EN": "Fijnaart-Zwingelspaansedijk"
+  }
+ },
+ "NL10247": {
+  "type": "Municipal",
+  "components": [
+   "FN",
+   "NO",
+   "NO2",
+   "O3",
+   "PM10",
+   "PM25",
+   "BCWB"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    5.393328,
+    51.407365
+   ]
+  },
+  "municipality": "Veldhoven",
+  "url": "",
+  "province": null,
+  "organisation": "RIVM",
+  "location": "Veldhoven-Europalaan",
+  "year_start": "",
+  "description": {
+   "NL": "Veldhoven-Europalaan",
+   "EN": "Veldhoven-Europalaan"
+  }
+ },
+ "NL10248": {
+  "type": "Regional",
+  "components": [
+   "PM25",
+   "NO",
+   "NH3",
+   "LKI",
+   "PM10",
+   "NO2"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    5.5433281,
+    51.69818779
+   ]
+  },
+  "municipality": "Bernheze",
+  "url": null,
+  "province": null,
+  "organisation": "RIVM",
+  "location": "Nistelrode-Gagelstraat",
+  "year_start": "2022",
+  "description": {
+   "NL": "Nistelrode-Gagelstraat",
+   "EN": "Nistelrode"
+  }
+ },
+ "NL10318": {
+  "type": "Regional",
+  "components": [
+   "SO2",
+   "NO",
+   "PM10",
+   "O3",
+   "NO2"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    3.749484,
+    51.294498
+   ]
+  },
+  "municipality": "Terneuzen",
+  "url": "",
+  "province": null,
+  "organisation": "RIVM",
+  "location": "Philippine-Stelleweg",
+  "year_start": "",
+  "description": {
+   "NL": "Philippine-Stelleweg",
+   "EN": "Philippine-Stelleweg"
+  }
+ },
+ "NL10404": {
+  "type": "Municipal",
+  "components": [
+   "PM25",
+   "NO",
+   "PM10",
+   "O3",
+   "NO2"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    4.289185,
+    52.077148
+   ]
+  },
+  "municipality": "'s-Gravenhage",
+  "url": "",
+  "province": null,
+  "organisation": "RIVM",
+  "location": "Den Haag-Rebecquestraat",
+  "year_start": "",
+  "description": {
+   "NL": "Den Haag-Rebecquestraat",
+   "EN": "Den Haag-Rebecquestraat"
+  }
+ },
+ "NL10418": {
+  "type": "Municipal",
+  "components": [
+   "PM25",
+   "NO",
+   "PM10",
+   "O3",
+   "NO2"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    4.479923,
+    51.914233
+   ]
+  },
+  "municipality": "Rotterdam",
+  "url": "",
+  "province": null,
+  "organisation": "RIVM",
+  "location": "Rotterdam-Schiedamsevest",
+  "year_start": "",
+  "description": {
+   "NL": "Rotterdam-Schiedamsevest",
+   "EN": "Rotterdam-Schiedamsevest"
+  }
+ },
+ "NL10437": {
+  "type": "Regional",
+  "components": [
+   "NO",
+   "PM10",
+   "O3",
+   "NO2"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    4.450529,
+    51.786579
+   ]
+  },
+  "municipality": "Hoeksche Waard",
+  "url": "",
+  "province": null,
+  "organisation": "RIVM",
+  "location": "Westmaas-Groeneweg",
+  "year_start": "",
+  "description": {
+   "NL": "Westmaas-Groeneweg",
+   "EN": "Westmaas-Groeneweg"
+  }
+ },
+ "NL10442": {
+  "type": "Municipal",
+  "components": [
+   "NO",
+   "PM10",
+   "O3",
+   "NO2"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    4.708239,
+    51.800658
+   ]
+  },
+  "municipality": "Dordrecht",
+  "url": "",
+  "province": null,
+  "organisation": "RIVM",
+  "location": "Dordrecht-Bamendaweg",
+  "year_start": "",
+  "description": {
+   "NL": "Dordrecht-Bamendaweg",
+   "EN": "Dordrecht-Bamendaweg"
+  }
+ },
+ "NL10444": {
+  "type": "Regional",
+  "components": [
+   "FN",
+   "NH3",
+   "NO",
+   "NO2",
+   "O3",
+   "PM10",
+   "PM25",
+   "SO2",
+   "BCWB"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    4.510817,
+    52.296556
+   ]
+  },
+  "municipality": "Noordwijk",
+  "url": "",
+  "province": null,
+  "organisation": "RIVM",
+  "location": "De Zilk-Vogelaarsdreef",
+  "year_start": "",
+  "description": {
+   "NL": "De Zilk-Vogelaarsdreef",
+   "EN": "De Zilk-Vogelaarsdreef"
+  }
+ },
+ "NL10445": {
+  "type": "Traffic",
+  "components": [
+   "NO",
+   "NO2",
+   "PM10"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    4.315872,
+    52.075071
+   ]
+  },
+  "municipality": "'s-Gravenhage",
+  "url": "",
+  "province": null,
+  "organisation": "RIVM",
+  "location": "Den Haag-Amsterdamse Veerkade",
+  "year_start": "",
+  "description": {
+   "NL": "Den Haag-Amsterdamse Veerkade",
+   "EN": "Den Haag-Amsterdamse Veerkade"
+  }
+ },
+ "NL10446": {
+  "type": "Municipal",
+  "components": [
+   "NO",
+   "PM10",
+   "O3",
+   "NO2"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    4.359376,
+    52.039023
+   ]
+  },
+  "municipality": "'s-Gravenhage",
+  "url": "",
+  "province": null,
+  "organisation": "RIVM",
+  "location": "Den Haag-Bleriotlaan",
+  "year_start": "",
+  "description": {
+   "NL": "Den Haag-Bleriotlaan",
+   "EN": "Den Haag-Bleriotlaan"
+  }
+ },
+ "NL10449": {
+  "type": "Traffic",
+  "components": [
+   "PM25",
+   "NO",
+   "PM10",
+   "O3",
+   "NO2"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    4.329431,
+    51.914883
+   ]
+  },
+  "municipality": "Vlaardingen",
+  "url": "",
+  "province": null,
+  "organisation": "RIVM",
+  "location": "Vlaardingen-Riouwlaan",
+  "year_start": "2019",
+  "description": {
+   "NL": "Vlaardingen-Riouwlaan",
+   "EN": "Vlaardingen-Riouwlaan"
+  }
+ },
+ "NL10450": {
+  "type": "Traffic",
+  "components": [
+   "NO2",
+   "NO",
+   "PM10",
+   "NOx",
+   "O3",
+   "PM2.5",
+   "PM25"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    4.318551,
+    52.062537
+   ]
+  },
+  "municipality": "'s-Gravenhage",
+  "url": null,
+  "province": null,
+  "organisation": "RIVM",
+  "location": "Den Haag-Neherkade",
+  "year_start": "2022",
+  "description": {
+   "NL": "Den Haag - Neherkade",
+   "EN": "Nieuw RIVM station"
+  }
+ },
+ "NL10538": {
+  "type": "Regional",
+  "components": [
+   "PM25",
+   "NO",
+   "NH3",
+   "PM10",
+   "O3",
+   "NO2"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    5.048975,
+    52.80342
+   ]
+  },
+  "municipality": "Hollands Kroon",
+  "url": "",
+  "province": null,
+  "organisation": "RIVM",
+  "location": "Wieringerwerf-Medemblikkerweg",
+  "year_start": "",
+  "description": {
+   "NL": "Wieringerwerf-Medemblikkerweg",
+   "EN": "Wieringerwerf-Medemblikkerweg"
+  }
+ },
+ "NL10617": {
+  "type": "Regional",
+  "components": [
+   "NO",
+   "PM10",
+   "O3",
+   "NO2"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    5.59338,
+    52.423214
+   ]
+  },
+  "municipality": "Dronten",
+  "url": "",
+  "province": null,
+  "organisation": "RIVM",
+  "location": "Biddinghuizen-Kuilweg",
+  "year_start": "",
+  "description": {
+   "NL": "Biddinghuizen-Kuilweg",
+   "EN": "Biddinghuizen-Kuilweg"
+  }
+ },
+ "NL10633": {
+  "type": "Regional",
+  "components": [
+   "FN",
+   "NH3",
+   "NO",
+   "NO2",
+   "O3",
+   "PM10",
+   "BCWB"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    4.83819,
+    52.13795
+   ]
+  },
+  "municipality": "Woerden",
+  "url": "",
+  "province": null,
+  "organisation": "RIVM",
+  "location": "Zegveld-Oude Meije",
+  "year_start": "",
+  "description": {
+   "NL": "Zegveld-Oude Meije",
+   "EN": "Zegveld-Oude Meije"
+  }
+ },
+ "NL10636": {
+  "type": "Traffic",
+  "components": [
+   "PM25",
+   "NO",
+   "PM10",
+   "NO2"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    5.124464,
+    52.105031
+   ]
+  },
+  "municipality": "Utrecht",
+  "url": "",
+  "province": null,
+  "organisation": "RIVM",
+  "location": "Utrecht-Kardinaal de Jongweg",
+  "year_start": "",
+  "description": {
+   "NL": "Utrecht-Kardinaal de Jongweg",
+   "EN": "Utrecht-Kardinaal de Jongweg"
+  }
+ },
+ "NL10639": {
+  "type": "Traffic",
+  "components": [
+   "NO",
+   "PM10",
+   "O3",
+   "NO2"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    5.120507,
+    52.067748
+   ]
+  },
+  "municipality": "Utrecht",
+  "url": "",
+  "province": null,
+  "organisation": "RIVM",
+  "location": "Utrecht-Constant Erzeijstraat",
+  "year_start": "1987",
+  "description": {
+   "NL": "Utrecht-Constant Erzeijstraat",
+   "EN": "Utrecht-Constant Erzeijstraat"
+  }
+ },
+ "NL10641": {
+  "type": "Traffic",
+  "components": [
+   "FN",
+   "NO",
+   "NO2",
+   "O3",
+   "PM10",
+   "PM25",
+   "BCWB"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    4.987444,
+    52.20153
+   ]
+  },
+  "municipality": "Stichtse Vecht",
+  "url": "",
+  "province": null,
+  "organisation": "RIVM",
+  "location": "Breukelen-A2",
+  "year_start": "",
+  "description": {
+   "NL": "Breukelen-A2",
+   "EN": "Breukelen-A2"
+  }
+ },
+ "NL10643": {
+  "type": "Municipal",
+  "components": [
+   "PM25",
+   "NO",
+   "O3",
+   "NO2"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    5.128183,
+    52.101308
+   ]
+  },
+  "municipality": "Utrecht",
+  "url": "",
+  "province": null,
+  "organisation": "RIVM",
+  "location": "Utrecht-Griftpark",
+  "year_start": "",
+  "description": {
+   "NL": "Utrecht-Griftpark",
+   "EN": "Utrecht-Griftpark"
+  }
+ },
+ "NL10644": {
+  "type": "Municipal",
+  "components": [
+   "NO",
+   "NO2",
+   "O3",
+   "PM10",
+   "PM25",
+   "SO2",
+   "FN",
+   "BCWB",
+   "Hg",
+   "PS"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    4.923301,
+    51.974489
+   ]
+  },
+  "municipality": "Lopik",
+  "url": "",
+  "province": null,
+  "organisation": "RIVM",
+  "location": "Cabauw-Wielsekade",
+  "year_start": "",
+  "description": {
+   "NL": "Cabauw-Wielsekade",
+   "EN": "Cabauw-Wielsekade"
+  }
+ },
+ "NL10722": {
+  "type": "Regional",
+  "components": [
+   "SO2",
+   "NO",
+   "PM10",
+   "O3",
+   "PS",
+   "NO2"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    6.605367,
+    52.091801
+   ]
+  },
+  "municipality": "Berkelland",
+  "url": "",
+  "province": null,
+  "organisation": "RIVM",
+  "location": "Eibergen-Lintveldseweg",
+  "year_start": "",
+  "description": {
+   "NL": "Eibergen-Lintveldseweg",
+   "EN": "Eibergen-Lintveldseweg"
+  }
+ },
+ "NL10738": {
+  "type": "Regional",
+  "components": [
+   "PM25",
+   "NO",
+   "NH3",
+   "PM10",
+   "O3",
+   "NO2"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    5.708419,
+    52.111621
+   ]
+  },
+  "municipality": "Ede",
+  "url": "",
+  "province": null,
+  "organisation": "RIVM",
+  "location": "Wekerom-Riemterdijk",
+  "year_start": "",
+  "description": {
+   "NL": "Wekerom-Riemterdijk",
+   "EN": "Wekerom-Riemterdijk"
+  }
+ },
+ "NL10741": {
+  "type": "Traffic",
+  "components": [
+   "CO",
+   "FN",
+   "NO",
+   "NO2",
+   "PM10",
+   "PM25",
+   "BCWB"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    5.857777,
+    51.841372
+   ]
+  },
+  "municipality": "Nijmegen",
+  "url": "",
+  "province": null,
+  "organisation": "RIVM",
+  "location": "Nijmegen-Graafseweg",
+  "year_start": "",
+  "description": {
+   "NL": "Nijmegen-Graafseweg",
+   "EN": "Nijmegen-Graafseweg"
+  }
+ },
+ "NL10742": {
+  "type": "Municipal",
+  "components": [
+   "PM25",
+   "NO",
+   "FN",
+   "O3",
+   "BCWB",
+   "NO2"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    5.856938,
+    51.838221
+   ]
+  },
+  "municipality": "Nijmegen",
+  "url": "",
+  "province": null,
+  "organisation": "RIVM",
+  "location": "Nijmegen-Ruyterstraat",
+  "year_start": "",
+  "description": {
+   "NL": "Nijmegen-Ruyterstraat",
+   "EN": "Nijmegen-Ruyterstraat"
+  }
+ },
+ "NL10807": {
+  "type": "Regional",
+  "components": [
+   "NO",
+   "FN",
+   "PM10",
+   "O3",
+   "BCWB",
+   "NO2"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    6.402919,
+    52.38833
+   ]
+  },
+  "municipality": "Hellendoorn",
+  "url": "",
+  "province": null,
+  "organisation": "RIVM",
+  "location": "Hellendoorn-Luttenbergerweg",
+  "year_start": "",
+  "description": {
+   "NL": "Hellendoorn-Luttenbergerweg",
+   "EN": "Hellendoorn-Luttenbergerweg"
+  }
+ },
+ "NL10818": {
+  "type": "Regional",
+  "components": [
+   "NO",
+   "PM10",
+   "O3",
+   "NO2"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    6.017571,
+    52.654144
+   ]
+  },
+  "municipality": "Steenwijkerland",
+  "url": "",
+  "province": null,
+  "organisation": "RIVM",
+  "location": "Barsbeek-De Veenen",
+  "year_start": "",
+  "description": {
+   "NL": "Barsbeek-De Veenen",
+   "EN": "Barsbeek-De Veenen"
+  }
+ },
+ "NL10821": {
+  "type": "Municipal",
+  "components": [
+   "PM25",
+   "NO",
+   "FN",
+   "PM10",
+   "BCWB",
+   "NO2"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    6.919494,
+    52.234504
+   ]
+  },
+  "municipality": "Enschede",
+  "url": "",
+  "province": null,
+  "organisation": "RIVM",
+  "location": "Enschede-Winkelshorst",
+  "year_start": "",
+  "description": {
+   "NL": "Enschede-Winkelshorst",
+   "EN": "Enschede-Winkelshorst"
+  }
+ },
+ "NL10918": {
+  "type": "Regional",
+  "components": [
+   "NO",
+   "PM10",
+   "O3",
+   "NO2"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    5.573491,
+    52.916915
+   ]
+  },
+  "municipality": "De Friese Meren",
+  "url": "",
+  "province": null,
+  "organisation": "RIVM",
+  "location": "Balk-Trophornsterweg",
+  "year_start": "",
+  "description": {
+   "NL": "Balk-Trophornsterweg",
+   "EN": "Balk-Trophornsterweg"
+  }
+ },
+ "NL10929": {
+  "type": "Regional",
+  "components": [
+   "FN",
+   "NH3",
+   "NO",
+   "NO2",
+   "O3",
+   "PM10",
+   "BCWB"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    6.932432,
+    52.875725
+   ]
+  },
+  "municipality": "Borger-Odoorn",
+  "url": "",
+  "province": null,
+  "organisation": "RIVM",
+  "location": "Valthermond-Noorderdiep",
+  "year_start": "",
+  "description": {
+   "NL": "Valthermond-Noorderdiep",
+   "EN": "Valthermond-Noorderdiep"
+  }
+ },
+ "NL10934": {
+  "type": "Regional",
+  "components": [
+   "NO",
+   "NO2",
+   "O3",
+   "PM10",
+   "PM25",
+   "SO2",
+   "NH3",
+   "UFP",
+   "PS"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    6.276815,
+    53.330425
+   ]
+  },
+  "municipality": "Noardeast-Fryslân",
+  "url": "",
+  "province": null,
+  "organisation": "RIVM",
+  "location": "Kollumerwaard-Hooge Zuidwal",
+  "year_start": "",
+  "description": {
+   "NL": "Kollumerwaard-Hooge Zuidwal",
+   "EN": "Kollumerwaard-Hooge Zuidwal"
+  }
+ },
+ "NL10937": {
+  "type": "Traffic",
+  "components": [
+   "PM25",
+   "NO",
+   "PM10",
+   "NO2"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    6.578901,
+    53.217796
+   ]
+  },
+  "municipality": "Groningen",
+  "url": "",
+  "province": null,
+  "organisation": "RIVM",
+  "location": "Groningen-Europaweg",
+  "year_start": "",
+  "description": {
+   "NL": "Groningen-Europaweg",
+   "EN": "Groningen-Europaweg"
+  }
+ },
+ "NL10938": {
+  "type": "Municipal",
+  "components": [
+   "PM25",
+   "NO",
+   "FN",
+   "PM10",
+   "O3",
+   "BCWB",
+   "NO2"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    6.608937,
+    53.246535
+   ]
+  },
+  "municipality": "Groningen",
+  "url": "",
+  "province": null,
+  "organisation": "RIVM",
+  "location": "Groningen-Nijensteinheerd",
+  "year_start": "",
+  "description": {
+   "NL": "Groningen-Nijensteinheerd",
+   "EN": "Groningen-Nijensteinheerd"
+  }
+ },
+ "NL49003": {
+  "type": "Municipal",
+  "components": [
+   "FN",
+   "NO",
+   "NO2",
+   "O3",
+   "BCWB",
+   "PM10",
+   "PM25"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    4.943822,
+    52.389314
+   ]
+  },
+  "municipality": "Amsterdam",
+  "url": "",
+  "province": null,
+  "organisation": "GGD Amsterdam",
+  "location": "Amsterdam-Nieuwendammerdijk",
+  "year_start": "1998",
+  "description": {
+   "NL": "Amsterdam-Nieuwendammerdijk",
+   "EN": "Amsterdam-Nieuwendammerdijk"
+  }
+ },
+ "NL49007": {
+  "type": "Traffic",
+  "components": [
+   "PM25",
+   "NO",
+   "CO",
+   "FN",
+   "PM10",
+   "NO2"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    4.845233,
+    52.381331
+   ]
+  },
+  "municipality": "Amsterdam",
+  "url": "",
+  "province": null,
+  "organisation": "GGD Amsterdam",
+  "location": "Amsterdam-Einsteinweg",
+  "year_start": "1998",
+  "description": {
+   "NL": "Amsterdam-Einsteinweg",
+   "EN": "Amsterdam-Einsteinweg"
+  }
+ },
+ "NL49012": {
+  "type": "Traffic",
+  "components": [
+   "CO",
+   "FN",
+   "NO",
+   "NO2",
+   "O3",
+   "PM10",
+   "PM25",
+   "BCWB"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    4.887811,
+    52.389983
+   ]
+  },
+  "municipality": "Amsterdam",
+  "url": "",
+  "province": null,
+  "organisation": "GGD Amsterdam",
+  "location": "Amsterdam-Van Diemenstraat",
+  "year_start": "1998",
+  "description": {
+   "NL": "Amsterdam-Van Diemenstraat",
+   "EN": "Amsterdam-Van Diemenstraat"
+  }
+ },
+ "NL49014": {
+  "type": "Municipal",
+  "components": [
+   "CO",
+   "FN",
+   "NO",
+   "NO2",
+   "O3",
+   "PM10",
+   "PM25",
+   "BCWB"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    4.866208,
+    52.359714
+   ]
+  },
+  "municipality": "Amsterdam",
+  "url": "",
+  "province": null,
+  "organisation": "GGD Amsterdam",
+  "location": "Amsterdam-Vondelpark",
+  "year_start": "1998",
+  "description": {
+   "NL": "Amsterdam-Vondelpark",
+   "EN": "Amsterdam-Vondelpark"
+  }
+ },
+ "NL49016": {
+  "type": "Municipal",
+  "components": [
+   "PM10",
+   "PM25",
+   "SO2"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    4.870157,
+    52.393972
+   ]
+  },
+  "municipality": "Amsterdam",
+  "url": "",
+  "province": null,
+  "organisation": "GGD Amsterdam",
+  "location": "Amsterdam-Westerpark",
+  "year_start": "1998",
+  "description": {
+   "NL": "Amsterdam-Westerpark",
+   "EN": "Amsterdam-Westerpark"
+  }
+ },
+ "NL49017": {
+  "type": "Traffic",
+  "components": [
+   "C6H6",
+   "C7H8",
+   "C8H10",
+   "FN",
+   "NO",
+   "NO2",
+   "PM10",
+   "PM25"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    4.8997,
+    52.358039
+   ]
+  },
+  "municipality": "Amsterdam",
+  "url": "",
+  "province": null,
+  "organisation": "GGD Amsterdam",
+  "location": "Amsterdam-Stadhouderskade",
+  "year_start": "",
+  "description": {
+   "NL": "Amsterdam-Stadhouderskade",
+   "EN": "Amsterdam-Stadhouderskade"
+  }
+ },
+ "NL49020": {
+  "type": "Traffic",
+  "components": [
+   "NO",
+   "FN",
+   "PM10",
+   "BCWB",
+   "NO2"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    4.860319,
+    52.374786
+   ]
+  },
+  "municipality": "Amsterdam",
+  "url": "",
+  "province": null,
+  "organisation": "GGD Amsterdam",
+  "location": "Amsterdam-Jan van Galenstraat",
+  "year_start": "2007",
+  "description": {
+   "NL": "Amsterdam-Jan van Galenstraat",
+   "EN": "Amsterdam-Jan van Galenstraat"
+  }
+ },
+ "NL49546": {
+  "type": "Industrial",
+  "components": [
+   "C6H6",
+   "C7H8",
+   "C8H10",
+   "NO",
+   "PM10",
+   "NO2"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    4.83206,
+    52.42023
+   ]
+  },
+  "municipality": "Zaanstad",
+  "url": "",
+  "province": null,
+  "organisation": "GGD Amsterdam",
+  "location": "Zaanstad-Hemkade",
+  "year_start": "2009",
+  "description": {
+   "NL": "Zaanstad-Hemkade",
+   "EN": "Zaanstad-Hemkade"
+  }
+ },
+ "NL49551": {
+  "type": "Industrial",
+  "components": [
+   "CO",
+   "FN",
+   "H2S",
+   "NO",
+   "NO2",
+   "PM10",
+   "PM25",
+   "SO2",
+   "BCWB"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    4.6018419999999995,
+    52.463039
+   ]
+  },
+  "municipality": "Velsen",
+  "url": "",
+  "province": null,
+  "organisation": "GGD Amsterdam",
+  "location": "IJmuiden-Kanaalstraat",
+  "year_start": "1998",
+  "description": {
+   "NL": "IJmuiden-Kanaalstraat",
+   "EN": "IJmuiden-Kanaalstraat"
+  }
+ },
+ "NL49553": {
+  "type": "Industrial",
+  "components": [
+   "CO",
+   "FN",
+   "H2S",
+   "NO",
+   "NO2",
+   "PM10",
+   "PM25",
+   "SO2",
+   "BCWB"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    4.601986,
+    52.493992
+   ]
+  },
+  "municipality": "Velsen",
+  "url": "",
+  "province": null,
+  "organisation": "GGD Amsterdam",
+  "location": "Wijk aan Zee-De Banjaert",
+  "year_start": "1998",
+  "description": {
+   "NL": "Wijk aan Zee-De Banjaert",
+   "EN": "Wijk aan Zee-De Banjaert"
+  }
+ },
+ "NL49556": {
+  "type": "Regional",
+  "components": [
+   "PM25",
+   "SO2",
+   "FN",
+   "PM10",
+   "BCWB"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    4.8617,
+    52.56359
+   ]
+  },
+  "municipality": "Alkmaar",
+  "url": "",
+  "province": null,
+  "organisation": "GGD Amsterdam",
+  "location": "De Rijp-Oostdijkje",
+  "year_start": "",
+  "description": {
+   "NL": "De Rijp-Oostdijkje",
+   "EN": "De Rijp-Oostdijkje"
+  }
+ },
+ "NL49557": {
+  "type": "Industrial",
+  "components": [
+   "C6H6",
+   "C7H8",
+   "C8H10",
+   "PM25",
+   "PM10",
+   "C10H8"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    4.599313,
+    52.490052
+   ]
+  },
+  "municipality": "Beverwijk",
+  "url": null,
+  "province": null,
+  "organisation": "GGD Amsterdam",
+  "location": "Wijk aan Zee-Bosweg",
+  "year_start": "2020",
+  "description": {
+   "NL": "Wijk aan Zee-Bosweg",
+   "EN": "Wijk aan Zee-Bosweg"
+  }
+ },
+ "NL49561": {
+  "type": "Other",
+  "components": [
+   "PM25",
+   "NO",
+   "CO",
+   "PM10",
+   "NO2"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    4.774006,
+    52.334003
+   ]
+  },
+  "municipality": "Haarlemmermeer",
+  "url": "",
+  "province": null,
+  "organisation": "GGD Amsterdam",
+  "location": "Badhoevedorp-Sloterweg",
+  "year_start": "1998",
+  "description": {
+   "NL": "Badhoevedorp-Sloterweg",
+   "EN": "Badhoevedorp-Sloterweg"
+  }
+ },
+ "NL49564": {
+  "type": "Other",
+  "components": [
+   "NO",
+   "NO2",
+   "PM10"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    4.71507132053375,
+    52.3274501787129
+   ]
+  },
+  "municipality": "Haarlemmermeer",
+  "url": "",
+  "province": null,
+  "organisation": "GGD Amsterdam",
+  "location": "Hoofddorp-Hoofdweg",
+  "year_start": "1998",
+  "description": {
+   "NL": "Hoofddorp-Hoofdweg",
+   "EN": "Hoofddorp-Hoofdweg"
+  }
+ },
+ "NL49565": {
+  "type": "Regional",
+  "components": [
+   "NO",
+   "NO2",
+   "PM10"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    4.77082,
+    52.28013
+   ]
+  },
+  "municipality": "Haarlemmermeer",
+  "url": "",
+  "province": null,
+  "organisation": "GGD Amsterdam",
+  "location": "Oude Meer-Aalsmeerderdijk",
+  "year_start": "2010",
+  "description": {
+   "NL": "Oude Meer-Aalsmeerderdijk",
+   "EN": "Oude Meer-Aalsmeerderdijk"
+  }
+ },
+ "NL49570": {
+  "type": "Other",
+  "components": [
+   "PM10",
+   "PM25"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    4.640531,
+    52.489303
+   ]
+  },
+  "municipality": "Velsen",
+  "url": "",
+  "province": null,
+  "organisation": "GGD Amsterdam",
+  "location": "Beverwijk-Creutzberglaan",
+  "year_start": "2007",
+  "description": {
+   "NL": "Beverwijk-Creutzberglaan",
+   "EN": "Beverwijk-Creutzberglaan"
+  }
+ },
+ "NL49572": {
+  "type": "Industrial",
+  "components": [
+   "PM10",
+   "PM25"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    4.6288,
+    52.4744
+   ]
+  },
+  "municipality": "Velsen",
+  "url": "",
+  "province": null,
+  "organisation": "GGD Amsterdam",
+  "location": "Velsen-Staalstraat",
+  "year_start": "2011",
+  "description": {
+   "NL": "Velsen-Staalstraat",
+   "EN": "Velsen-Staalstraat"
+  }
+ },
+ "NL49573": {
+  "type": "Industrial",
+  "components": [
+   "PM10",
+   "PM25"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    4.579343,
+    52.478871
+   ]
+  },
+  "municipality": "Velsen",
+  "url": "",
+  "province": null,
+  "organisation": "GGD Amsterdam",
+  "location": "Velsen-Reyndersweg",
+  "year_start": "2011",
+  "description": {
+   "NL": "Velsen-Reyndersweg",
+   "EN": "Velsen-Reyndersweg"
+  }
+ },
+ "NL49680": {
+  "type": "Municipal",
+  "components": [
+   "PM25",
+   "NO",
+   "PM10",
+   "O3",
+   "PS",
+   "NO2"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    5.239257,
+    52.373572
+   ]
+  },
+  "municipality": "Almere",
+  "url": null,
+  "province": null,
+  "organisation": "GGD Amsterdam",
+  "location": "Almere-Boomgaardweg",
+  "year_start": "2024",
+  "description": {
+   "NL": "Almere-Boomgaardweg",
+   "EN": "Almere-Boomgaardweg"
+  }
+ },
+ "NL49701": {
+  "type": "Municipal",
+  "components": [
+   "PM25",
+   "NO",
+   "FN",
+   "PM10",
+   "PS",
+   "BCWB",
+   "NO2"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    4.816706,
+    52.448011
+   ]
+  },
+  "municipality": "Zaanstad",
+  "url": "",
+  "province": null,
+  "organisation": "GGD Amsterdam",
+  "location": "Zaandam-Wagenschotpad",
+  "year_start": "2006",
+  "description": {
+   "NL": "Zaandam-Wagenschotpad",
+   "EN": "Zaandam-Wagenschotpad"
+  }
+ },
+ "NL49703": {
+  "type": "Regional",
+  "components": [
+   "C6H6",
+   "C7H8",
+   "C8H10",
+   "NO",
+   "NO2",
+   "PM10",
+   "PM25"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    4.728581,
+    52.398437
+   ]
+  },
+  "municipality": "Haarlemmermeer",
+  "url": "",
+  "province": null,
+  "organisation": "GGD Amsterdam",
+  "location": "Spaarnwoude-Machineweg",
+  "year_start": "",
+  "description": {
+   "NL": "Spaarnwoude-Machineweg",
+   "EN": "Spaarnwoude-Machineweg"
+  }
+ },
+ "NL49704": {
+  "type": "Industrial",
+  "components": [
+   "C6H6",
+   "C7H8",
+   "C8H10",
+   "NO",
+   "NO2",
+   "PM10",
+   "PM25",
+   "SO2"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    4.773,
+    52.428
+   ]
+  },
+  "municipality": "Zaanstad",
+  "url": "",
+  "province": null,
+  "organisation": "GGD Amsterdam",
+  "location": "Zaanstad-Hoogtij",
+  "year_start": "2009",
+  "description": {
+   "NL": "Zaanstad-Hoogtij",
+   "EN": "Zaanstad-Hoogtij"
+  }
+ },
+ "NL49980": {
+  "type": "Regional",
+  "components": [
+   "PM10",
+   "PM25"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    7.038925,
+    53.290343
+   ]
+  },
+  "municipality": "Delfzijl",
+  "url": null,
+  "province": null,
+  "organisation": "GGD Amsterdam",
+  "location": "Baamsum - Oude Ae",
+  "year_start": "2025",
+  "description": {
+   "NL": "Nieuw station",
+   "EN": "New station"
+  }
+ },
+ "NL50002": {
+  "type": "Industrial",
+  "components": [
+   "NO",
+   "NO2",
+   "O3"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    5.81071,
+    50.96309
+   ]
+  },
+  "municipality": "Sittard-Geleen",
+  "url": "",
+  "province": null,
+  "organisation": "ODZL (Limburg)",
+  "location": "Geleen-Vouershof ",
+  "year_start": "1986",
+  "description": {
+   "NL": "Geleen-Vouershof ",
+   "EN": "Geleen-Vouershof "
+  }
+ },
+ "NL50003": {
+  "type": "Industrial",
+  "components": [
+   "PM25",
+   "NO",
+   "PM10",
+   "O3",
+   "PS",
+   "NO2"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    5.82224,
+    50.98445
+   ]
+  },
+  "municipality": "Sittard-Geleen",
+  "url": "",
+  "province": null,
+  "organisation": "ODZL (Limburg)",
+  "location": "Geleen-Asterstraat",
+  "year_start": "1986",
+  "description": {
+   "NL": "Geleen-Asterstraat",
+   "EN": "Geleen-Asterstraat"
+  }
+ },
+ "NL50007": {
+  "type": "Municipal",
+  "components": [
+   "PM25",
+   "FN",
+   "PM10",
+   "O3",
+   "BCWB"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    5.6758,
+    50.85205
+   ]
+  },
+  "municipality": "Maastricht",
+  "url": "",
+  "province": null,
+  "organisation": "ODZL (Limburg)",
+  "location": "Maastricht-Hoge_Fronten",
+  "year_start": "2013",
+  "description": {
+   "NL": "Maastricht-Hoge_Fronten",
+   "EN": "Maastricht-Hoge_Fronten"
+  }
+ },
+ "NL50010": {
+  "type": "Traffic",
+  "components": [
+   "FN",
+   "NO",
+   "NO2",
+   "O3",
+   "PM10",
+   "PM25",
+   "PS",
+   "BCWB"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    5.718977489396707,
+    50.841053234998604
+   ]
+  },
+  "municipality": "Maastricht",
+  "url": "",
+  "province": null,
+  "organisation": "ODZL (Limburg)",
+  "location": "Maastricht-A2-Philipsweg",
+  "year_start": "2020",
+  "description": {
+   "NL": "Maastricht-A2-Philipsweg",
+   "EN": "Maastricht-A2-Philipsweg"
+  }
+ },
+ "NL50011": {
+  "type": "Other",
+  "components": [
+   "PM10",
+   "PM25"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    5.771363,
+    51.303331
+   ]
+  },
+  "municipality": "Nederweert",
+  "url": null,
+  "province": null,
+  "organisation": "ODZL (Limburg)",
+  "location": "Nederweert-Kuilstraat",
+  "year_start": "2024",
+  "description": {
+   "NL": "naam",
+   "EN": "naam"
+  }
+ },
+ "NL50012": {
+  "type": "Other",
+  "components": [
+   "PM25",
+   "FN",
+   "PM10",
+   "BCWB"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    5.703113,
+    50.78366
+   ]
+  },
+  "municipality": "Eijsden-Margraten",
+  "url": null,
+  "province": null,
+  "organisation": "ODZL (Limburg)",
+  "location": "Eijsden-Trichterweg",
+  "year_start": "2024",
+  "description": {
+   "NL": "Eijsden-Trichterweg",
+   "EN": "Eijsden-Trichterweg"
+  }
+ },
+ "NL50013": {
+  "type": "Other",
+  "components": [
+   "PS"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    5.773652,
+    50.905079
+   ]
+  },
+  "municipality": "Meerssen",
+  "url": null,
+  "province": null,
+  "organisation": "ODZL (Limburg)",
+  "location": "Meerssen- Beekerweg",
+  "year_start": "2024",
+  "description": {
+   "NL": "Meerssen- Beekerweg",
+   "EN": "Meerssen- Beekerweg"
+  }
+ },
+ "NL50014": {
+  "type": "Regional",
+  "components": [
+   "NO2",
+   "NO",
+   "O3",
+   "PM10",
+   "PM25",
+   "FN",
+   "PS",
+   "BCWB"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    5.916794379061132,
+    50.75998070408913
+   ]
+  },
+  "municipality": "Gulpen-Wittem",
+  "url": null,
+  "province": null,
+  "organisation": "ODZL (Limburg)",
+  "location": "Gulpen-Kuttingerweg",
+  "year_start": "2025",
+  "description": {
+   "NL": "Gulpen-Kuttingerweg",
+   "EN": "Gulpen-Kuttingerweg"
+  }
+ },
+ "NL53001": {
+  "type": "Other",
+  "components": [
+   "C6H6",
+   "C7H8",
+   "C8H10",
+   "NO",
+   "NO2",
+   "PM10",
+   "PM25"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    4.3202367,
+    51.393289
+   ]
+  },
+  "municipality": "Woensdrecht",
+  "url": "",
+  "province": null,
+  "organisation": "OMWB (Midden en West Brabant)",
+  "location": "Ossendrecht-Burgemeester Voetenstraat",
+  "year_start": "",
+  "description": {
+   "NL": "Ossendrecht-Burgemeester Voetenstraat",
+   "EN": "Ossendrecht-Burgemeester Voetenstraat"
+  }
+ },
+ "NL53004": {
+  "type": "Other",
+  "components": [
+   "C6H6",
+   "C7H8",
+   "C8H10",
+   "FN",
+   "NO",
+   "NO2",
+   "PM10",
+   "PM25"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    4.623713,
+    51.699409
+   ]
+  },
+  "municipality": "Moerdijk",
+  "url": "",
+  "province": null,
+  "organisation": "OMWB (Midden en West Brabant)",
+  "location": "Moerdijk-Julianastraat",
+  "year_start": "",
+  "description": {
+   "NL": "Moerdijk-Julianastraat",
+   "EN": "Moerdijk-Julianastraat"
+  }
+ },
+ "NL53015": {
+  "type": "Other",
+  "components": [
+   "PM25",
+   "C6H6",
+   "C7H8",
+   "C8H10",
+   "NO",
+   "NO2",
+   "PM10"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    4.541659,
+    51.6689355
+   ]
+  },
+  "municipality": "Moerdijk",
+  "url": "",
+  "province": null,
+  "organisation": "OMWB (Midden en West Brabant)",
+  "location": "Klundert-Kerkweg",
+  "year_start": "",
+  "description": {
+   "NL": "Klundert-Kerkweg",
+   "EN": "Klundert-Kerkweg"
+  }
+ },
+ "NL53016": {
+  "type": "Other",
+  "components": [
+   "C6H6",
+   "C7H8",
+   "C8H10",
+   "NO",
+   "NO2",
+   "PM10",
+   "PM25"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    4.594882,
+    51.653205
+   ]
+  },
+  "municipality": "Moerdijk",
+  "url": "",
+  "province": null,
+  "organisation": "OMWB (Midden en West Brabant)",
+  "location": "Zevenbergen-Galgenweg",
+  "year_start": "",
+  "description": {
+   "NL": "Zevenbergen-Galgenweg",
+   "EN": "Zevenbergen-Galgenweg"
+  }
+ },
+ "NL53020": {
+  "type": "Other",
+  "components": [
+   "C6H6",
+   "C7H8",
+   "C8H10",
+   "NO",
+   "NO2",
+   "PM10",
+   "PM25"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    4.583248,
+    51.713396
+   ]
+  },
+  "municipality": "Moerdijk",
+  "url": "",
+  "province": null,
+  "organisation": "OMWB (Midden en West Brabant)",
+  "location": "Strijensas Buitendijk",
+  "year_start": "2016",
+  "description": {
+   "NL": "Strijensas Buitendijk",
+   "EN": "Strijensas Buitendijk"
+  }
+ },
+ "NL54004": {
+  "type": "Regional",
+  "components": [
+   "PM25",
+   "NO",
+   "FN",
+   "PM10",
+   "BCWB",
+   "NO2"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    5.969485,
+    51.978328
+   ]
+  },
+  "municipality": "Arnhem",
+  "url": "",
+  "province": null,
+  "organisation": "ODGM (Groene Metropool)",
+  "location": "Arnhem Velperbroek",
+  "year_start": "2010",
+  "description": {
+   "EN": "Arnhem Velperbroek",
+   "NL": "Arnhem Velperbroek"
+  }
+ },
+ "NL54010": {
+  "type": "Other",
+  "components": [
+   "PM10",
+   "PM25"
+  ],
+  "geometry": {
+   "type": "point",
+   "coordinates": [
+    5.897657,
+    51.962296
+   ]
+  },
+  "municipality": "Arnhem",
+  "url": "",
+  "province": null,
+  "organisation": "ODGM (Groene Metropool)",
+  "location": "Arnhem GelreDome",
+  "year_start": "2016",
+  "description": {
+   "NL": "Arnhem GelreDome",
+   "EN": "Arnhem GelreDome"
+  }
+ }
+}

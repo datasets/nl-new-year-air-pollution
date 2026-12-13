@@ -1,0 +1,93 @@
+station,name,municipality,station_type,organisation,longitude,latitude
+NL01485,Rotterdam-Hoogvliet,Rotterdam,Municipal,DCMR (Rijnmond),4.35524,51.86742
+NL01487,Rotterdam-Pleinweg,Rotterdam,Traffic,DCMR (Rijnmond),4.48066,51.89113
+NL01488,Rotterdam-Zwartewaalstraat,Rotterdam,Municipal,DCMR (Rijnmond),4.48759,51.89361
+NL01489,Ridderkerk-A16,Ridderkerk,Traffic,DCMR (Rijnmond),4.58007,51.86942
+NL01491,Overschie-A13,Rotterdam,Traffic,DCMR (Rijnmond),4.4307,51.93858
+NL01493,Rotterdam-Statenweg,Rotterdam,Traffic,DCMR (Rijnmond),4.46136,51.92711
+NL01494,Schiedam-A.Arienstraat,Schiedam,Municipal,DCMR (Rijnmond),4.40139,51.92139
+NL01495,Maassluis-Kwartellaan,Maassluis,Municipal,DCMR (Rijnmond),4.22799,51.93207
+NL01496,Rotterdam-HvHolland,Rotterdam,Other,DCMR (Rijnmond),4.121944,51.977802999084986
+NL01497,Rotterdam-Maasvlakte,Rotterdam,Regional,DCMR (Rijnmond),3.99972,51.933517
+NL01909,,,,,,
+NL01912,Ridderkerk-Voorweg,Ridderkerk,Regional,DCMR (Rijnmond),4.563812,51.861729
+NL01913,Sluiskil-Stroodorpestraat,Terneuzen,Industrial,DCMR (Rijnmond),3.83859,51.27938
+NL10131,Vredepeel-Vredeweg,Venray,Regional,RIVM,5.85307,51.54052
+NL10133,Wijnandsrade-Opfergeltstraat,Beekdaelen,Regional,RIVM,5.881748,50.90228
+NL10136,Heerlen-Looierstraat,Heerlen,Traffic,RIVM,5.970496,50.88796
+NL10138,Heerlen-Jamboreepad,Heerlen,Municipal,RIVM,5.986853,50.90032
+NL10230,Biest Houtakker-Biestsestraat,Hilvarenbeek,Regional,RIVM,5.14845,51.51844
+NL10235,Huijbergen-Vennekenstraat,Woensdrecht,Regional,RIVM,4.359835,51.43444
+NL10236,Eindhoven-Genovevalaan,Eindhoven,Traffic,RIVM,5.47235,51.46866
+NL10237,Eindhoven-Noordbrabantlaan,Eindhoven,Traffic,RIVM,5.444833,51.44416
+NL10240,Breda-Tilburgseweg,Breda,Traffic,RIVM,4.824944,51.59353
+NL10241,Breda-Bastenakenstraat,Breda,Municipal,RIVM,4.781016,51.60308
+NL10246,Fijnaart-Zwingelspaansedijk,Moerdijk,Regional,RIVM,4.515271,51.653729
+NL10247,Veldhoven-Europalaan,Veldhoven,Municipal,RIVM,5.393328,51.407365
+NL10248,Nistelrode-Gagelstraat,Bernheze,Regional,RIVM,5.5433281,51.69818779
+NL10318,Philippine-Stelleweg,Terneuzen,Regional,RIVM,3.749484,51.294498
+NL10404,Den Haag-Rebecquestraat,'s-Gravenhage,Municipal,RIVM,4.289185,52.077148
+NL10418,Rotterdam-Schiedamsevest,Rotterdam,Municipal,RIVM,4.479923,51.914233
+NL10437,Westmaas-Groeneweg,Hoeksche Waard,Regional,RIVM,4.450529,51.786579
+NL10442,Dordrecht-Bamendaweg,Dordrecht,Municipal,RIVM,4.708239,51.800658
+NL10444,De Zilk-Vogelaarsdreef,Noordwijk,Regional,RIVM,4.510817,52.296556
+NL10445,Den Haag-Amsterdamse Veerkade,'s-Gravenhage,Traffic,RIVM,4.315872,52.075071
+NL10446,Den Haag-Bleriotlaan,'s-Gravenhage,Municipal,RIVM,4.359376,52.039023
+NL10449,Vlaardingen-Riouwlaan,Vlaardingen,Traffic,RIVM,4.329431,51.914883
+NL10450,Den Haag-Neherkade,'s-Gravenhage,Traffic,RIVM,4.318551,52.062537
+NL10538,Wieringerwerf-Medemblikkerweg,Hollands Kroon,Regional,RIVM,5.048975,52.80342
+NL10617,Biddinghuizen-Kuilweg,Dronten,Regional,RIVM,5.59338,52.423214
+NL10633,Zegveld-Oude Meije,Woerden,Regional,RIVM,4.83819,52.13795
+NL10636,Utrecht-Kardinaal de Jongweg,Utrecht,Traffic,RIVM,5.124464,52.105031
+NL10639,Utrecht-Constant Erzeijstraat,Utrecht,Traffic,RIVM,5.120507,52.067748
+NL10641,Breukelen-A2,Stichtse Vecht,Traffic,RIVM,4.987444,52.20153
+NL10643,Utrecht-Griftpark,Utrecht,Municipal,RIVM,5.128183,52.101308
+NL10644,Cabauw-Wielsekade,Lopik,Municipal,RIVM,4.923301,51.974489
+NL10722,Eibergen-Lintveldseweg,Berkelland,Regional,RIVM,6.605367,52.091801
+NL10738,Wekerom-Riemterdijk,Ede,Regional,RIVM,5.708419,52.111621
+NL10741,Nijmegen-Graafseweg,Nijmegen,Traffic,RIVM,5.857777,51.841372
+NL10742,Nijmegen-Ruyterstraat,Nijmegen,Municipal,RIVM,5.856938,51.838221
+NL10807,Hellendoorn-Luttenbergerweg,Hellendoorn,Regional,RIVM,6.402919,52.38833
+NL10818,Barsbeek-De Veenen,Steenwijkerland,Regional,RIVM,6.017571,52.654144
+NL10821,Enschede-Winkelshorst,Enschede,Municipal,RIVM,6.919494,52.234504
+NL10918,Balk-Trophornsterweg,De Friese Meren,Regional,RIVM,5.573491,52.916915
+NL10929,Valthermond-Noorderdiep,Borger-Odoorn,Regional,RIVM,6.932432,52.875725
+NL10934,Kollumerwaard-Hooge Zuidwal,Noardeast-Fryslân,Regional,RIVM,6.276815,53.330425
+NL10937,Groningen-Europaweg,Groningen,Traffic,RIVM,6.578901,53.217796
+NL10938,Groningen-Nijensteinheerd,Groningen,Municipal,RIVM,6.608937,53.246535
+NL49003,Amsterdam-Nieuwendammerdijk,Amsterdam,Municipal,GGD Amsterdam,4.943822,52.389314
+NL49007,Amsterdam-Einsteinweg,Amsterdam,Traffic,GGD Amsterdam,4.845233,52.381331
+NL49012,Amsterdam-Van Diemenstraat,Amsterdam,Traffic,GGD Amsterdam,4.887811,52.389983
+NL49014,Amsterdam-Vondelpark,Amsterdam,Municipal,GGD Amsterdam,4.866208,52.359714
+NL49016,Amsterdam-Westerpark,Amsterdam,Municipal,GGD Amsterdam,4.870157,52.393972
+NL49017,Amsterdam-Stadhouderskade,Amsterdam,Traffic,GGD Amsterdam,4.8997,52.358039
+NL49020,Amsterdam-Jan van Galenstraat,Amsterdam,Traffic,GGD Amsterdam,4.860319,52.374786
+NL49546,Zaanstad-Hemkade,Zaanstad,Industrial,GGD Amsterdam,4.83206,52.42023
+NL49551,IJmuiden-Kanaalstraat,Velsen,Industrial,GGD Amsterdam,4.6018419999999995,52.463039
+NL49553,Wijk aan Zee-De Banjaert,Velsen,Industrial,GGD Amsterdam,4.601986,52.493992
+NL49556,De Rijp-Oostdijkje,Alkmaar,Regional,GGD Amsterdam,4.8617,52.56359
+NL49557,Wijk aan Zee-Bosweg,Beverwijk,Industrial,GGD Amsterdam,4.599313,52.490052
+NL49561,Badhoevedorp-Sloterweg,Haarlemmermeer,Other,GGD Amsterdam,4.774006,52.334003
+NL49564,Hoofddorp-Hoofdweg,Haarlemmermeer,Other,GGD Amsterdam,4.71507132053375,52.3274501787129
+NL49565,Oude Meer-Aalsmeerderdijk,Haarlemmermeer,Regional,GGD Amsterdam,4.77082,52.28013
+NL49570,Beverwijk-Creutzberglaan,Velsen,Other,GGD Amsterdam,4.640531,52.489303
+NL49572,Velsen-Staalstraat,Velsen,Industrial,GGD Amsterdam,4.6288,52.4744
+NL49573,Velsen-Reyndersweg,Velsen,Industrial,GGD Amsterdam,4.579343,52.478871
+NL49680,Almere-Boomgaardweg,Almere,Municipal,GGD Amsterdam,5.239257,52.373572
+NL49701,Zaandam-Wagenschotpad,Zaanstad,Municipal,GGD Amsterdam,4.816706,52.448011
+NL49703,Spaarnwoude-Machineweg,Haarlemmermeer,Regional,GGD Amsterdam,4.728581,52.398437
+NL49704,Zaanstad-Hoogtij,Zaanstad,Industrial,GGD Amsterdam,4.773,52.428
+NL49980,Baamsum - Oude Ae,Delfzijl,Regional,GGD Amsterdam,7.038925,53.290343
+NL50003,Geleen-Asterstraat,Sittard-Geleen,Industrial,ODZL (Limburg),5.82224,50.98445
+NL50007,Maastricht-Hoge_Fronten,Maastricht,Municipal,ODZL (Limburg),5.6758,50.85205
+NL50010,Maastricht-A2-Philipsweg,Maastricht,Traffic,ODZL (Limburg),5.718977489396707,50.841053234998604
+NL50011,Nederweert-Kuilstraat,Nederweert,Other,ODZL (Limburg),5.771363,51.303331
+NL50012,Eijsden-Trichterweg,Eijsden-Margraten,Other,ODZL (Limburg),5.703113,50.78366
+NL50014,Gulpen-Kuttingerweg,Gulpen-Wittem,Regional,ODZL (Limburg),5.916794379061132,50.75998070408913
+NL53001,Ossendrecht-Burgemeester Voetenstraat,Woensdrecht,Other,OMWB (Midden en West Brabant),4.3202367,51.393289
+NL53004,Moerdijk-Julianastraat,Moerdijk,Other,OMWB (Midden en West Brabant),4.623713,51.699409
+NL53015,Klundert-Kerkweg,Moerdijk,Other,OMWB (Midden en West Brabant),4.541659,51.6689355
+NL53016,Zevenbergen-Galgenweg,Moerdijk,Other,OMWB (Midden en West Brabant),4.594882,51.653205
+NL53020,Strijensas Buitendijk,Moerdijk,Other,OMWB (Midden en West Brabant),4.583248,51.713396
+NL54004,Arnhem Velperbroek,Arnhem,Regional,ODGM (Groene Metropool),5.969485,51.978328
+NL54010,Arnhem GelreDome,Arnhem,Other,ODGM (Groene Metropool),5.897657,51.962296

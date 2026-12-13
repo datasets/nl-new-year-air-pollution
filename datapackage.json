@@ -1,0 +1,381 @@
+{
+  "name": "nl-new-year-air-pollution",
+  "title": "Dutch New Year Fireworks Smoke: Hourly Particulate Pollution by Station, 2015-2026",
+  "description": "Every New Year in the Netherlands, PM10 particle pollution jumps in the first hour after midnight to roughly four to 11 times the level of the previous afternoon, as fireworks go off. This dataset has hourly PM10 and PM2.5 readings from about 80 Luchtmeetnet monitoring stations for 31 December and 1 January of each New Year from 2014-15 to 2025-26, with national medians by hour and a one-row-per-year summary. In the first hour of 2026 the median station read 120 micrograms of PM10 per cubic metre, against 13 the previous afternoon; the worst station hour in 2025-26 was nearly 1,850, in Utrecht. A national ban on consumer fireworks applies from New Year 2026-27.",
+  "status": "structured",
+  "version": "2026.12.0",
+  "keywords": [
+    "fireworks air pollution",
+    "New Year fireworks Netherlands",
+    "vuurwerk fijnstof",
+    "fireworks ban Netherlands",
+    "vuurwerkverbod",
+    "PM10",
+    "PM2.5",
+    "particulate matter",
+    "Luchtmeetnet",
+    "RIVM",
+    "air quality Netherlands",
+    "oud en nieuw luchtkwaliteit"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-ND-4.0",
+      "title": "Creative Commons Attribution-NoDerivatives 4.0, Luchtmeetnet's licence for data published through luchtmeetnet.nl. The hourly readings are reproduced unchanged (format conversion only); the medians, counts and ratios are factual statistics computed from them. Credit: Luchtmeetnet (RIVM and partners).",
+      "path": "https://creativecommons.org/licenses/by-nd/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Luchtmeetnet open API: measurements and stations (RIVM, GGD Amsterdam, DCMR Rijnmond, Provincie Limburg, Omgevingsdienst Noordzeekanaalgebied and others)",
+      "path": "https://api-docs.luchtmeetnet.nl/"
+    },
+    {
+      "title": "Luchtmeetnet, Open data: licence statement (CC BY-ND 4.0), archived as archive/luchtmeetnet-open-data-page.json",
+      "path": "https://www.luchtmeetnet.nl/informatie/download-data/open-data"
+    }
+  ],
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-12-13"
+  },
+  "resources": [
+    {
+      "path": "data/summary.csv",
+      "name": "summary",
+      "title": "Each New Year: particulate pollution on the afternoon of 31 December and in the first hour of 1 January",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "new_year"
+        ],
+        "fields": [
+          {
+            "name": "new_year",
+            "type": "year",
+            "description": "The New Year the row belongs to: 2026 means the night of 31 December 2025 to 1 January 2026."
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "The New Year as a span, e.g. 2025-26."
+          },
+          {
+            "name": "national_ban",
+            "type": "string",
+            "description": "National ban on consumer fireworks in force for this New Year: \"COVID-19 ban\" for 2020-21 and 2021-22, when the sale and use of consumer fireworks were banned during the pandemic (F1 fireworks such as sparklers, and professional displays, were still allowed); otherwise \"none\". Local bans in some municipalities are not recorded.",
+            "constraints": {
+              "enum": [
+                "none",
+                "COVID-19 ban"
+              ]
+            }
+          },
+          {
+            "name": "pm10_afternoon_median",
+            "type": "number",
+            "description": "PM10 on the afternoon of 31 December: the arithmetic mean of the six hourly medians across reporting stations from 12:00 to 18:00 Dutch time (calculated at full precision, rounded on output), micrograms per cubic metre."
+          },
+          {
+            "name": "pm10_first_hour_median",
+            "type": "number",
+            "description": "PM10 in the first hour of the year (00:00-01:00 on 1 January): median across the stations reporting, micrograms per cubic metre."
+          },
+          {
+            "name": "pm10_first_hour_ratio",
+            "type": "number",
+            "description": "PM10 first-hour median divided by the afternoon median."
+          },
+          {
+            "name": "pm10_first_hour_stations",
+            "type": "integer",
+            "description": "Number of stations reporting PM10 in the first hour."
+          },
+          {
+            "name": "pm10_highest_hour",
+            "type": "number",
+            "description": "Highest hourly PM10 at any station in the 48 hours, micrograms per cubic metre."
+          },
+          {
+            "name": "pm10_highest_station",
+            "type": "string",
+            "description": "Station code of that highest hour (see stations)."
+          },
+          {
+            "name": "pm10_highest_hour_start",
+            "type": "datetime",
+            "description": "Start of that hour, Dutch time (UTC+1)."
+          },
+          {
+            "name": "pm25_afternoon_median",
+            "type": "number",
+            "description": "PM2.5 on the afternoon of 31 December: the arithmetic mean of the six hourly medians across reporting stations from 12:00 to 18:00 Dutch time (calculated at full precision, rounded on output), micrograms per cubic metre."
+          },
+          {
+            "name": "pm25_first_hour_median",
+            "type": "number",
+            "description": "PM2.5 in the first hour of the year (00:00-01:00 on 1 January): median across the stations reporting, micrograms per cubic metre."
+          },
+          {
+            "name": "pm25_first_hour_ratio",
+            "type": "number",
+            "description": "PM2.5 first-hour median divided by the afternoon median."
+          },
+          {
+            "name": "pm25_first_hour_stations",
+            "type": "integer",
+            "description": "Number of stations reporting PM2.5 in the first hour."
+          },
+          {
+            "name": "pm25_highest_hour",
+            "type": "number",
+            "description": "Highest hourly PM2.5 at any station in the 48 hours, micrograms per cubic metre."
+          },
+          {
+            "name": "pm25_highest_station",
+            "type": "string",
+            "description": "Station code of that highest hour (see stations)."
+          },
+          {
+            "name": "pm25_highest_hour_start",
+            "type": "datetime",
+            "description": "Start of that hour, Dutch time (UTC+1)."
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/national-by-hour.csv",
+      "name": "national-by-hour",
+      "title": "National median particulate pollution, hour by hour, 31 December and 1 January",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "new_year",
+          "pollutant",
+          "hours_from_midnight"
+        ],
+        "fields": [
+          {
+            "name": "new_year",
+            "type": "year",
+            "description": "The New Year the row belongs to: 2026 means the night of 31 December 2025 to 1 January 2026."
+          },
+          {
+            "name": "pollutant",
+            "type": "string",
+            "description": "PM10 (particles up to 10 micrometres) or PM2.5 (up to 2.5 micrometres).",
+            "constraints": {
+              "enum": [
+                "PM10",
+                "PM2.5"
+              ]
+            }
+          },
+          {
+            "name": "hours_from_midnight",
+            "type": "integer",
+            "description": "Start of the hour relative to midnight on 1 January, Dutch time: 0 is the first hour of the year (00:00-01:00), -1 the last hour of the old year, -24 the hour from 00:00 on 31 December, 23 the hour from 23:00 on 1 January."
+          },
+          {
+            "name": "hour_start",
+            "type": "datetime",
+            "description": "Start of the hour, Dutch time (UTC+1)."
+          },
+          {
+            "name": "stations",
+            "type": "integer",
+            "description": "Stations reporting that hour."
+          },
+          {
+            "name": "median",
+            "type": "number",
+            "description": "Median across reporting stations, micrograms per cubic metre."
+          },
+          {
+            "name": "highest",
+            "type": "number",
+            "description": "Highest station reading that hour, micrograms per cubic metre."
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/hourly.csv",
+      "name": "hourly",
+      "title": "Hourly PM10 and PM2.5 by station, 31 December and 1 January each New Year",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "new_year",
+          "station",
+          "pollutant",
+          "hour_start"
+        ],
+        "fields": [
+          {
+            "name": "new_year",
+            "type": "year",
+            "description": "The New Year the row belongs to: 2026 means the night of 31 December 2025 to 1 January 2026."
+          },
+          {
+            "name": "station",
+            "type": "string",
+            "description": "Luchtmeetnet station code (see stations)."
+          },
+          {
+            "name": "pollutant",
+            "type": "string",
+            "description": "PM10 (particles up to 10 micrometres) or PM2.5 (up to 2.5 micrometres).",
+            "constraints": {
+              "enum": [
+                "PM10",
+                "PM2.5"
+              ]
+            }
+          },
+          {
+            "name": "hour_start",
+            "type": "datetime",
+            "description": "Start of the hour measured, Dutch time (UTC+1)."
+          },
+          {
+            "name": "hour_end",
+            "type": "datetime",
+            "description": "End of the hour measured, Dutch time (UTC+1); the API's timestamp."
+          },
+          {
+            "name": "hours_from_midnight",
+            "type": "integer",
+            "description": "Start of the hour relative to midnight on 1 January, Dutch time: 0 is the first hour of the year (00:00-01:00), -1 the last hour of the old year, -24 the hour from 00:00 on 31 December, 23 the hour from 23:00 on 1 January."
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "description": "Hourly mean concentration, micrograms per cubic metre, as Luchtmeetnet publishes it. Negative values (2.4% of readings) are kept: measurement uncertainty can produce values below zero, and Luchtmeetnet keeps valid negative values in statistics. Seven readings of -99, a missing-value code, are left out."
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/stations.csv",
+      "name": "stations",
+      "title": "Monitoring stations",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "station"
+        ],
+        "fields": [
+          {
+            "name": "station",
+            "type": "string",
+            "description": "Luchtmeetnet station code."
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Station name (place and street)."
+          },
+          {
+            "name": "municipality",
+            "type": "string",
+            "description": "Municipality, where Luchtmeetnet gives one."
+          },
+          {
+            "name": "station_type",
+            "type": "string",
+            "description": "Luchtmeetnet's station type: Traffic (next to a busy road), Municipal (urban background), Regional (rural background), Industrial, or Other. Empty for NL01909, a retired station whose metadata the API no longer returns."
+          },
+          {
+            "name": "organisation",
+            "type": "string",
+            "description": "Network that runs the station."
+          },
+          {
+            "name": "longitude",
+            "type": "number",
+            "description": "Longitude, WGS84."
+          },
+          {
+            "name": "latitude",
+            "type": "number",
+            "description": "Latitude, WGS84."
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "first-hour",
+      "title": "Every New Year from 2014-15 to 2025-26, PM10 in the first hour was roughly four to 11 times the previous afternoon's",
+      "resourceName": "summary",
+      "specType": "plot",
+      "spec": {
+        "height": 360,
+        "marginLeft": 48,
+        "x": {
+          "label": null
+        },
+        "y": {
+          "grid": true,
+          "label": "PM10, micrograms per cubic metre (median station)"
+        },
+        "marks": [
+          {
+            "type": "barY",
+            "x": "label",
+            "y": "pm10_first_hour_median",
+            "fill": "#b91c1c",
+            "tip": true
+          },
+          {
+            "type": "tickY",
+            "x": "label",
+            "y": "pm10_afternoon_median",
+            "stroke": "#111827",
+            "strokeWidth": 2
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "label": "2019-20",
+                "v": 252,
+                "t": "First hour of 1 Jan"
+              }
+            ],
+            "x": "label",
+            "y": "v",
+            "text": "t",
+            "dy": -10,
+            "textAnchor": "middle",
+            "fontSize": 11
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "label": "2016-17",
+                "v": 39,
+                "t": "31 Dec afternoon"
+              }
+            ],
+            "x": "label",
+            "y": "v",
+            "text": "t",
+            "dy": -9,
+            "textAnchor": "middle",
+            "fontSize": 10,
+            "fill": "white"
+          }
+        ]
+      }
+    }
+  ]
+}
