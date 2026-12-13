@@ -331,48 +331,35 @@
             "type": "barY",
             "x": "label",
             "y": "pm10_first_hour_median",
-            "fill": "#b91c1c",
+            "fill": "#dc2626",
             "tip": true
           },
           {
-            "type": "tickY",
+            "type": "barY",
             "x": "label",
             "y": "pm10_afternoon_median",
-            "stroke": "#111827",
-            "strokeWidth": 2
+            "fill": "#111827"
           },
           {
             "type": "text",
             "staticData": [
               {
-                "label": "2019-20",
-                "v": 252,
-                "t": "First hour of 1 Jan"
-              }
-            ],
-            "x": "label",
-            "y": "v",
-            "text": "t",
-            "dy": -10,
-            "textAnchor": "middle",
-            "fontSize": 11
-          },
-          {
-            "type": "text",
-            "staticData": [
+                "label": "2023-24",
+                "v": 235,
+                "t": "Red: first hour of 1 January"
+              },
               {
-                "label": "2016-17",
-                "v": 39,
-                "t": "31 Dec afternoon"
+                "label": "2023-24",
+                "v": 215,
+                "t": "Black: afternoon of 31 December"
               }
             ],
             "x": "label",
             "y": "v",
             "text": "t",
-            "dy": -9,
             "textAnchor": "middle",
-            "fontSize": 10,
-            "fill": "white"
+            "fontSize": 12,
+            "fill": "#374151"
           }
         ]
       }
