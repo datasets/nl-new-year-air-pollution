@@ -397,7 +397,10 @@
           {
             "mark": {
               "type": "bar",
-              "color": "#111827"
+              "color": "#111827",
+              "width": {
+                "band": 0.4
+              }
             },
             "encoding": {
               "x": {
