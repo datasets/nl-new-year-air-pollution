@@ -316,33 +316,135 @@
       "title": "In the first hour of 2026, Dutch air was nine times as dirty as the afternoon before",
       "description": "Small particles in the air (PM10) at the typical monitoring station. Red is the first hour of 1 January, black the afternoon of 31 December. In every New Year covered, midnight was about four to 11 times worse.",
       "resourceName": "summary",
-      "specType": "plot",
+      "specType": "vega-lite",
       "spec": {
+        "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+        "width": "container",
         "height": 360,
-        "marginLeft": 48,
-        "x": {
-          "label": "New Year's Day",
-          "tickFormat": "d",
-          "ticks": [2016, 2018, 2020, 2022, 2024, 2026],
-          "type": "band"
+        "data": {
+          "url": "data/summary.csv",
+          "format": {
+            "type": "csv"
+          }
         },
-        "y": {
-          "grid": true,
-          "label": "PM10, micrograms per cubic metre"
-        },
-        "marks": [
+        "transform": [
           {
-            "type": "barY",
-            "x": "new_year",
-            "y": "pm10_first_hour_median",
-            "fill": "#dc2626",
-            "tip": true
+            "calculate": "isDate(datum.new_year) ? utcyear(datum.new_year) : toNumber(datum.new_year)",
+            "as": "yr"
           },
           {
-            "type": "barY",
-            "x": "new_year",
-            "y": "pm10_afternoon_median",
-            "fill": "#111827"
+            "calculate": "toNumber(datum.pm10_first_hour_median)",
+            "as": "night"
+          },
+          {
+            "calculate": "toNumber(datum.pm10_afternoon_median)",
+            "as": "aft"
+          }
+        ],
+        "layer": [
+          {
+            "mark": {
+              "type": "bar",
+              "color": "#dc2626"
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "ordinal",
+                "axis": {
+                  "title": "New Year's Day",
+                  "labelAngle": 0,
+                  "values": [
+                    2016,
+                    2018,
+                    2020,
+                    2022,
+                    2024,
+                    2026
+                  ],
+                  "grid": false
+                }
+              },
+              "y": {
+                "field": "night",
+                "type": "quantitative",
+                "axis": {
+                  "title": "PM10, micrograms per cubic metre",
+                  "tickCount": 6
+                },
+                "scale": {
+                  "zero": true
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "yr",
+                  "title": "New Year's Day"
+                },
+                {
+                  "field": "night",
+                  "title": "First hour of 1 January",
+                  "format": ".1f"
+                },
+                {
+                  "field": "aft",
+                  "title": "Afternoon of 31 December",
+                  "format": ".1f"
+                }
+              ]
+            }
+          },
+          {
+            "mark": {
+              "type": "bar",
+              "color": "#111827"
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "ordinal",
+                "axis": {
+                  "title": "New Year's Day",
+                  "labelAngle": 0,
+                  "values": [
+                    2016,
+                    2018,
+                    2020,
+                    2022,
+                    2024,
+                    2026
+                  ],
+                  "grid": false
+                }
+              },
+              "y": {
+                "field": "aft",
+                "type": "quantitative",
+                "axis": {
+                  "title": "PM10, micrograms per cubic metre",
+                  "tickCount": 6
+                },
+                "scale": {
+                  "zero": true
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "yr",
+                  "title": "New Year's Day"
+                },
+                {
+                  "field": "night",
+                  "title": "First hour of 1 January",
+                  "format": ".1f"
+                },
+                {
+                  "field": "aft",
+                  "title": "Afternoon of 31 December",
+                  "format": ".1f"
+                }
+              ]
+            }
           }
         ]
       }
