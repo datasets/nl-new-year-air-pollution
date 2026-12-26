@@ -320,26 +320,26 @@
       "spec": {
         "height": 360,
         "marginLeft": 48,
-        "marginBottom": 56,
         "x": {
-          "label": null,
-          "tickRotate": -45
+          "label": "New Year's Day",
+          "tickFormat": "d",
+          "type": "band"
         },
         "y": {
           "grid": true,
-          "label": "PM10, micrograms per cubic metre (median station)"
+          "label": "PM10, micrograms per cubic metre"
         },
         "marks": [
           {
             "type": "barY",
-            "x": "label",
+            "x": "new_year",
             "y": "pm10_first_hour_median",
             "fill": "#dc2626",
             "tip": true
           },
           {
             "type": "barY",
-            "x": "label",
+            "x": "new_year",
             "y": "pm10_afternoon_median",
             "fill": "#111827"
           },
@@ -347,17 +347,17 @@
             "type": "text",
             "staticData": [
               {
-                "label": "2023–24",
+                "new_year": 2023,
                 "v": 235,
                 "t": "Red: first hour of 1 January"
               },
               {
-                "label": "2023–24",
+                "new_year": 2023,
                 "v": 215,
                 "t": "Black: afternoon of 31 December"
               }
             ],
-            "x": "label",
+            "x": "new_year",
             "y": "v",
             "text": "t",
             "textAnchor": "middle",
