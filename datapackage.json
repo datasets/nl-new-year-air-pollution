@@ -313,14 +313,17 @@
   "views": [
     {
       "name": "first-hour",
-      "title": "Every New Year from 2014-15 to 2025-26, PM10 in the first hour was roughly four to 11 times the previous afternoon's",
+      "title": "In the first hour of 2026, Dutch air was nine times as dirty as the afternoon before",
+      "description": "Small particles in the air (PM10) at the typical monitoring station. Red is the first hour of 1 January, black the afternoon of 31 December. In every New Year covered, midnight was about four to 11 times worse.",
       "resourceName": "summary",
       "specType": "plot",
       "spec": {
         "height": 360,
         "marginLeft": 48,
+        "marginBottom": 56,
         "x": {
-          "label": null
+          "label": null,
+          "tickRotate": -45
         },
         "y": {
           "grid": true,
