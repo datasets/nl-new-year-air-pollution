@@ -20,7 +20,7 @@ Every New Year in the Netherlands, PM10 particle pollution jumps in the first ho
 ## Caveats
 
 - **The network changes.** Stations measuring PM10 at some point in the 48 hours rose from 68 in 2014-15 to 82 in 2025-26; stations reporting in the first hour rose from 41 to 79. In 2014-15 fewer stations reported in the first hour (41) than in the afternoon (64 to 68), so early years are less comparable.
-- **Don't compare the PM10 and PM2.5 medians with each other.** PM2.5 is part of PM10, but fewer stations measure it (60 against 79 in the first hour of 2026), so its median can come out higher: 349 against 252 in the first hour of 2020. At the 45 stations measuring both, PM10 was higher, 345 against 295.
+- **Don't compare the PM10 and PM2.5 medians with each other.** PM2.5 is part of PM10, but fewer stations measure it (60 against 79 in the first hour of 2026), so its median can come out higher: 349 against 252 in the first hour of 2020. At the 40 stations with both readings in that hour, PM10 was higher, 345 against 295.
 - **Hourly readings are not comparable with the EU and WHO limits**, which apply to daily or yearly averages; the comparison above is for scale only.
 - Negative values (2.4% of readings) are kept as published: measurement uncertainty can produce values below zero, and Luchtmeetnet keeps valid negative values in its statistics. Seven readings of -99, a missing-value code, are left out. Luchtmeetnet validates data after publication and may still revise recent values.
 
